@@ -1,0 +1,14 @@
+**************FLOWER RECOGNITION MODEL***************
+
+THIS IS A FLOWER RECOGNIZER THAT TELLS THE NAME OF THE FLOWER. 
+
+DATASET LINK:-
+
+		https://www.kaggle.com/datasets/alxmamaev/flowers-recognition
+
+DATASET CONSISTS OF ONLY 5 FLOWER SPECIES:
+1. DAISY
+2. DANDELION
+3. ROSE
+4. SUNFLOWER
+5. TULIP
